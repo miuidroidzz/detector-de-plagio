@@ -26,8 +26,9 @@ Este é um aplicativo simples de **detecção de plágio** entre dois textos, co
 ## ✅ **Como usar**
 
 ### 1. Clone ou baixe este repositório.
+```bash
+https://github.com/miuidroidzz/detector-de-plagio.git
 
 ### 2. Instale as dependências:
-
 ```bash
 pip install -r requirements.txt
